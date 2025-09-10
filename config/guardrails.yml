@@ -1,0 +1,9 @@
+# Guardrails for prompts
+never:
+  - "bundle multiple user problems"
+  - "regenerate database and UI together"
+  - "return non-JSON output"
+must:
+  - "respect JSON schema"
+  - "limit DB to 1–2 tables"
+  - "separate UI vs backend runs"

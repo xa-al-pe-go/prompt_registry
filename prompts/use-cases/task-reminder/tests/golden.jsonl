@@ -1,0 +1,2 @@
+{"id": "t1", "input": "Automate reminders for tasks.", "expect": {"core_model": ["task entry", "schedule reminder", "Slack notification"]}}
+{"id": "t2", "input": "Reset passwords without support.", "expect": {"core_model": ["email", "link generation", "confirmation"]}}

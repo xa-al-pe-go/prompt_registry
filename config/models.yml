@@ -1,0 +1,8 @@
+# Default models and params (edit as needed)
+defaults:
+  temperature: 0.2
+  max_tokens: 1200
+models:
+  - name: gpt-4.1-mini
+  - name: claude-3.5-sonnet
+  - name: gpt-5-turbo

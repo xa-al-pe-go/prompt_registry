@@ -1,0 +1,25 @@
+{
+  "pain_point": "Manual spreadsheet task tracking leads to missed deadlines.",
+  "vision": "Build a reminder flow so founders stay on top of deadlines without manual tracking.",
+  "core_model": [
+    "task entry",
+    "schedule reminder",
+    "Slack notification"
+  ],
+  "layout": {
+    "left": "task input",
+    "center": "reminder logic",
+    "right": "Slack confirmation",
+    "top": "settings"
+  },
+  "design_principles": [
+    "simple",
+    "reliable",
+    "automation-first"
+  ],
+  "key_flow_story": "Founder adds a task, picks reminder time, system posts a Slack notification at the right time.",
+  "future_evolution": [
+    "recurring reminders",
+    "PM tool integrations"
+  ]
+}

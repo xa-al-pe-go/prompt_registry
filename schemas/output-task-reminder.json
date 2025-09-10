@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LeanAutomationOutput",
+  "type": "object",
+  "required": [
+    "pain_point",
+    "vision",
+    "core_model",
+    "layout",
+    "design_principles",
+    "key_flow_story",
+    "future_evolution"
+  ],
+  "properties": {
+    "pain_point": {
+      "type": "string"
+    },
+    "vision": {
+      "type": "string"
+    },
+    "core_model": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "layout": {
+      "type": "object",
+      "required": [
+        "left",
+        "center",
+        "right",
+        "top"
+      ],
+      "properties": {
+        "left": {
+          "type": "string"
+        },
+        "center": {
+          "type": "string"
+        },
+        "right": {
+          "type": "string"
+        },
+        "top": {
+          "type": "string"
+        }
+      }
+    },
+    "design_principles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "key_flow_story": {
+      "type": "string"
+    },
+    "future_evolution": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
